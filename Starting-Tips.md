@@ -1,0 +1,1 @@
+When you spawn in you will notice that you can't cut down trees.
