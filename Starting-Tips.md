@@ -1,1 +1,1 @@
-When you spawn in you will notice that you can't cut down trees.
+When you spawn in you will notice that you can't cut down trees. This is because of the mod primitive start. if you want to get wood first thing you should do is get leaves of trees to get sticks, and also kill animals vanilla animals have not tested moded ones but you will get bones use it to create a bone axe.
